@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+# *.py[cod]
+# *$py.class
+# *.so
+# .Python
+.venv/
+venv/
+ENV/
+env/
+
+# # Model files (large binary files)
+# *.pt
+# *.pth
+# *.onnx
+# *.engine
+# *.tflite
+
+# Datasets and archives
+dataset_archives/
+datasets/
+archives/
+*.zip
+
+# Cloned external repositories
+Thermal-Image-Object-Detection/
+unidrone/
+
+# Output files
+*_detected.*
+*_output.*
+screenshots/
+output/
+results/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build
+build/
+dist/
+*.egg-info/

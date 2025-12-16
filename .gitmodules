@@ -1,0 +1,3 @@
+[submodule "Thermal-Image-Object-Detection"]
+	path = Thermal-Image-Object-Detection
+	url = https://github.com/tfiroze/Thermal-Image-Object-Detection.git
